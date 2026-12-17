@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Moodle Feedback Helper</title><link rel="stylesheet" href="popup.css"></head>
+<body>
+<header><div class="mark" aria-hidden="true">✓</div><div><h1>Feedback Helper</h1><p>Choose answers independently.</p></div><button id="refresh" class="secondary compact" title="Rescan page">↻ Rescan</button></header>
+<main>
+  <div id="status" role="status" aria-live="polite">Scanning the current page…</div>
+  <section id="bulk" hidden>
+    <label for="bulkAnswer">Optional bulk selection</label>
+    <div class="bulkrow"><select id="bulkAnswer"><option value="">Choose an answer</option></select><button id="bulkApply" class="secondary" disabled>Set all matching</button></div>
+    <p class="hint">You can still change each answer below.</p>
+  </section>
+  <section id="questions" aria-label="Questions"></section>
+</main>
+<footer><div class="footertext"><strong id="count">0 selected</strong><span>Submission stays manual.</span></div><button id="apply" disabled>Apply selected answers</button></footer>
+<script src="page.js"></script><script src="popup.js"></script>
+</body></html>
